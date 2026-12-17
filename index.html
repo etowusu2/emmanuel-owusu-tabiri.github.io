@@ -430,7 +430,18 @@ footer p + p { margin-top: 5px; }
            style="width:100%; height:280px; object-fit:cover; border-radius:5px;">
     </article>
   </div>
+<!-- Mission Photography Gallery -->
+<div class="mission-gallery">
+  <h3>Moments from the Missions</h3>
 
+  <div class="mission-gallery-grid">
+    <div class="mission-photo">
+      <img src="images/missions/mission-1.jpg"
+           alt="Evangelism and mission outreach">
+      <p>Mission Outreach</p>
+    </div>
+  </div>
+</div>
 <section id="missions">
   <div class="section-label">05 / Community &amp; Faith-Based Service</div>
   <h2 class="section-title">Evangelism &amp; Missions</h2>
@@ -453,6 +464,35 @@ footer p + p { margin-top: 5px; }
       <div class="tags"><span class="tag">Outreach Organisation</span><span class="tag">Community Engagement</span><span class="tag">Mobilisation</span></div>
     </article>
   </div>
+  .mission-gallery {
+  margin-top: 50px;
+}
+
+.mission-gallery h3 {
+  margin-bottom: 25px;
+}
+
+.mission-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.mission-photo {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.mission-photo img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.mission-photo p {
+  margin-top: 10px;
+}
 
   <h3 style="color:var(--navy); margin:38px 0 14px;">Selected Outreach Records</h3>
   <p class="section-intro" style="margin-bottom:18px;">Reported attendance and recorded salvation decisions from selected outreach activities.</p>
