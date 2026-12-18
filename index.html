@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,16 +19,25 @@
   --muted: #718096;
   --border: #e6e8eb;
 }
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
+
 html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   color: var(--text);
   line-height: 1.7;
   background: var(--white);
 }
+
 a { color: inherit; text-decoration: none; }
-a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+
+a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
 nav {
   position: sticky;
   top: 0;
@@ -41,8 +51,10 @@ nav {
   gap: 20px;
   box-shadow: 0 3px 14px rgba(0,0,0,.12);
 }
+
 .logo { font-size: 18px; font-weight: 700; white-space: nowrap; }
 .logo span { color: var(--gold); }
+
 .navlinks {
   display: flex;
   flex-wrap: wrap;
@@ -50,8 +62,10 @@ nav {
   gap: 15px 19px;
   font-size: 12px;
 }
+
 .navlinks a { transition: color .2s; }
 .navlinks a:hover, .navlinks a:focus-visible { color: var(--gold); }
+
 .hero {
   background: linear-gradient(120deg, #101e35, #203958);
   color: white;
@@ -60,7 +74,9 @@ nav {
   display: flex;
   align-items: center;
 }
+
 .hero-content { max-width: 880px; }
+
 .eyebrow, .section-label {
   color: var(--gold);
   text-transform: uppercase;
@@ -68,26 +84,32 @@ nav {
   font-size: 12px;
   font-weight: bold;
 }
+
 .eyebrow { margin-bottom: 22px; }
+
 .hero h1 {
   font-size: clamp(38px, 6vw, 68px);
   line-height: 1.12;
   margin-bottom: 18px;
   letter-spacing: -2px;
 }
+
 .hero h1 span { color: var(--gold); }
+
 .hero h2 {
   font-size: clamp(17px, 2.5vw, 24px);
   font-weight: 400;
   color: #d9e1ed;
   margin-bottom: 22px;
 }
+
 .hero p {
   max-width: 720px;
   color: #c6d0df;
   font-size: 16px;
   margin-bottom: 30px;
 }
+
 .btn {
   display: inline-block;
   padding: 12px 23px;
@@ -100,37 +122,60 @@ nav {
   margin: 5px 8px 5px 0;
   transition: .2s;
 }
+
 .btn:hover { background: white; border-color: white; }
 .btn-outline { border: 1px solid #aebbd0; color: white; background: transparent; }
 .btn-outline:hover { color: var(--navy); }
-section { padding: 85px 9%; scroll-margin-top: 78px; }
+
+section {
+  padding: 85px 9%;
+  scroll-margin-top: 78px;
+}
+
 .section-label { margin-bottom: 10px; }
+
 .section-title {
   font-size: clamp(27px, 4vw, 38px);
   color: var(--navy);
   line-height: 1.25;
   margin-bottom: 18px;
 }
-.section-intro { max-width: 780px; color: var(--muted); margin-bottom: 38px; }
+
+.section-intro {
+  max-width: 780px;
+  color: var(--muted);
+  margin-bottom: 38px;
+}
+
 .about-grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr;
   gap: 55px;
   align-items: start;
 }
+
 .about-text p { margin-bottom: 17px; }
+
 .info-panel {
   background: var(--cream);
   padding: 28px;
   border-left: 3px solid var(--gold);
 }
+
 .info-panel h3 { color: var(--navy); margin-bottom: 15px; }
 .info-panel p { margin-bottom: 13px; font-size: 14px; }
 .info-panel strong { color: var(--navy); }
+
 .dark-section { background: var(--navy); color: white; }
 .dark-section .section-title { color: white; }
 .dark-section .section-intro { color: #b8c5d5; }
-.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
 .card {
   padding: 27px;
   background: white;
@@ -139,8 +184,14 @@ section { padding: 85px 9%; scroll-margin-top: 78px; }
   transition: transform .2s, border-color .2s;
   min-width: 0;
 }
+
 .card:hover { transform: translateY(-4px); border-color: var(--gold); }
-.dark-section .card { background: var(--navy2); border-color: #30435d; }
+
+.dark-section .card {
+  background: var(--navy2);
+  border-color: #30435d;
+}
+
 .card-number {
   color: var(--gold);
   font-size: 13px;
@@ -148,21 +199,50 @@ section { padding: 85px 9%; scroll-margin-top: 78px; }
   letter-spacing: 2px;
   margin-bottom: 13px;
 }
-.card h3 { color: var(--navy); font-size: 19px; margin-bottom: 12px; }
+
+.card h3 {
+  color: var(--navy);
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
 .dark-section .card h3 { color: white; }
+
 .card p { font-size: 14px; color: var(--muted); }
 .dark-section .card p { color: #c0ccda; }
-.card ul { margin: 13px 0 0 18px; font-size: 13px; color: var(--muted); }
+
+.card ul {
+  margin: 13px 0 0 18px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
 .dark-section .card ul { color: #c0ccda; }
-.tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; }
-.tag { padding: 5px 11px; font-size: 11px; background: #f1eee6; color: var(--navy); border-radius: 3px; }
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.tag {
+  padding: 5px 11px;
+  font-size: 11px;
+  background: #f1eee6;
+  color: var(--navy);
+  border-radius: 3px;
+}
+
 .experience-item {
   border-left: 2px solid var(--gold);
   padding: 0 0 32px 25px;
   margin-left: 8px;
   position: relative;
 }
+
 .experience-item:last-child { padding-bottom: 0; }
+
 .experience-item:before {
   content: "";
   position: absolute;
@@ -173,48 +253,163 @@ section { padding: 85px 9%; scroll-margin-top: 78px; }
   border-radius: 50%;
   background: var(--gold);
 }
+
 .experience-item h3 { color: white; margin-bottom: 4px; }
-.experience-item .meta { color: var(--gold); font-size: 12px; font-weight: bold; letter-spacing: .4px; }
-.experience-item p { color: #c0ccda; font-size: 14px; margin-top: 7px; }
-.experience-item .organisation { color: #e4eaf2; font-weight: bold; }
+
+.experience-item .meta {
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: .4px;
+}
+
+.experience-item p {
+  color: #c0ccda;
+  font-size: 14px;
+  margin-top: 7px;
+}
+
+.experience-item .organisation {
+  color: #e4eaf2;
+  font-weight: bold;
+}
+
 .education-card {
   background: var(--cream);
   padding: 22px;
   border-radius: 5px;
   border-top: 3px solid var(--gold);
 }
+
 .education-card h3 { color: var(--navy); font-size: 17px; }
-.education-card p { color: var(--muted); font-size: 13px; margin-top: 6px; }
-.stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 24px; }
+
+.education-card p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
 .stat {
   background: var(--cream);
   border-top: 3px solid var(--gold);
   padding: 18px;
   text-align: center;
 }
-.stat strong { display: block; color: var(--navy); font-size: 27px; line-height: 1.2; }
-.stat span { display: block; color: var(--muted); font-size: 12px; margin-top: 7px; }
-.outreach-note { font-size: 12px; color: var(--muted); margin-top: 18px; }
+
+.stat strong {
+  display: block;
+  color: var(--navy);
+  font-size: 27px;
+  line-height: 1.2;
+}
+
+.stat span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.outreach-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 18px;
+}
+
+/* Mission photo gallery */
+
+.mission-gallery {
+  margin-top: 45px;
+}
+
+.mission-gallery h3 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.mission-gallery .section-intro {
+  margin-bottom: 22px;
+}
+
+.mission-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.mission-photo {
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--cream);
+  border: 1px solid var(--border);
+}
+
+.mission-photo img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  transition: transform .3s;
+}
+
+.mission-photo:hover img {
+  transform: scale(1.04);
+}
+
+.mission-photo p {
+  padding: 12px 15px;
+  color: var(--text);
+  font-size: 13px;
+}
+
 .contact-section {
   background: linear-gradient(120deg, #101e35, #203958);
   color: white;
   text-align: center;
 }
+
 .contact-section h2 { color: white; }
-.contact-section p { color: #c5cfdd; max-width: 700px; margin: 0 auto 25px; }
-.contact-section .email { margin-top: 22px; font-size: 14px; }
-footer { background: #0b1628; color: #aebbd0; text-align: center; padding: 25px; font-size: 12px; }
+
+.contact-section p {
+  color: #c5cfdd;
+  max-width: 700px;
+  margin: 0 auto 25px;
+}
+
+.contact-section .email {
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+footer {
+  background: #0b1628;
+  color: #aebbd0;
+  text-align: center;
+  padding: 25px;
+  font-size: 12px;
+}
+
 footer p + p { margin-top: 5px; }
+
 @media(max-width: 900px) {
   nav { align-items: flex-start; flex-direction: column; }
   .navlinks { gap: 12px 16px; }
 }
+
 @media(max-width: 760px) {
   .hero { padding: 75px 7%; min-height: 500px; }
   section { padding: 65px 7%; }
   .about-grid, .grid { grid-template-columns: 1fr; gap: 18px; }
   .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
 @media(max-width: 420px) {
   nav { padding: 14px 6%; }
   .logo { font-size: 16px; }
@@ -222,14 +417,19 @@ footer p + p { margin-top: 5px; }
   .hero h1 { letter-spacing: -1px; }
   .stat { padding: 14px 9px; }
 }
+
 @media(prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  *, *::before, *::after {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
 }
 </style>
 </head>
 
 <body>
+
 <nav aria-label="Main navigation">
   <a class="logo" href="#top" aria-label="Emmanuel Owusu Tabiri, home">EMMANUEL <span>OWUSU TABIRI</span></a>
   <div class="navlinks">
@@ -420,28 +620,6 @@ footer p + p { margin-top: 5px; }
   </div>
 </section>
 
-  <h3 style="color:var(--navy); margin:38px 0 14px;">Mission Photo Gallery</h3>
-  <p class="section-intro">Selected photographs from evangelism, missions and community outreach activities.</p>
-
-  <div class="grid">
-    <article class="card">
-      <img src="images/missions/mission-1.jpg"
-           alt="Mission and evangelism outreach"
-           style="width:100%; height:280px; object-fit:cover; border-radius:5px;">
-    </article>
-  </div>
-<!-- Mission Photography Gallery -->
-<div class="mission-gallery">
-  <h3>Moments from the Missions</h3>
-
-  <div class="mission-gallery-grid">
-    <div class="mission-photo">
-      <img src="images/missions/mission-1.jpg"
-           alt="Evangelism and mission outreach">
-      <p>Mission Outreach</p>
-    </div>
-  </div>
-</div>
 <section id="missions">
   <div class="section-label">05 / Community &amp; Faith-Based Service</div>
   <h2 class="section-title">Evangelism &amp; Missions</h2>
@@ -450,6 +628,7 @@ footer p + p { margin-top: 5px; }
     outreach organisation, community engagement and mobilisation, and participation in
     faith-based initiatives. This work complements my wider interest in service and community development.
   </p>
+
   <div class="grid">
     <article class="card">
       <div class="card-number">MISSION INVOLVEMENT</div>
@@ -464,35 +643,17 @@ footer p + p { margin-top: 5px; }
       <div class="tags"><span class="tag">Outreach Organisation</span><span class="tag">Community Engagement</span><span class="tag">Mobilisation</span></div>
     </article>
   </div>
-  .mission-gallery {
-  margin-top: 50px;
-}
 
-.mission-gallery h3 {
-  margin-bottom: 25px;
-}
-
-.mission-gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
-}
-
-.mission-photo {
-  overflow: hidden;
-  border-radius: 12px;
-}
-
-.mission-photo img {
-  width: 100%;
-  height: 280px;
-  object-fit: cover;
-  display: block;
-}
-
-.mission-photo p {
-  margin-top: 10px;
-}
+  <div class="mission-gallery">
+    <h3>Mission Photo Gallery</h3>
+    <p class="section-intro">Selected photographs from evangelism, missions and community outreach activities.</p>
+    <div class="mission-gallery-grid">
+      <article class="mission-photo">
+        <img src="images/missions/mission-1.jpg" alt="Mission and evangelism outreach">
+        <p>Mission and evangelism outreach</p>
+      </article>
+    </div>
+  </div>
 
   <h3 style="color:var(--navy); margin:38px 0 14px;">Selected Outreach Records</h3>
   <p class="section-intro" style="margin-bottom:18px;">Reported attendance and recorded salvation decisions from selected outreach activities.</p>
@@ -506,6 +667,7 @@ footer p + p { margin-top: 5px; }
     <div class="stat"><strong>50</strong><span>Recorded salvation decisions at Bekwai</span></div>
     <div class="stat"><strong>~25</strong><span>People reported to have given their lives to Christ during Hyrieso mission outreach</span></div>
   </div>
+
   <p class="outreach-note">The figures are presented as reported outreach records. Attendance and recorded decisions are distinct measures and should not be interpreted as independently verified outcomes.</p>
 
   <article class="card" style="margin-top:22px;">
@@ -582,16 +744,15 @@ footer p + p { margin-top: 5px; }
     programme development, grants and institutional partnerships, as well as appropriate
     community and mission collaborations. I am open to professional collaborations and
     relevant international opportunities.
-  </p> 
+  </p>
   <div class="cv-downloads">
-  <a class="btn" href="Emmanuel_Owusu_Tabiri_Project_Management_CV.pdf" download>
-    Download Project Management CV
-  </a>
-
-  <a class="btn" href="Emmanuel_Owusu_Tabiri_Research_Public_Health_CV.pdf" download>
-    Download Research & Public Health CV
-  </a>
-</div>
+    <a class="btn" href="Emmanuel_Owusu_Tabiri_Project_Management_CV.pdf" download>
+      Download Project Management CV
+    </a>
+    <a class="btn" href="Emmanuel_Owusu_Tabiri_Research_Public_Health_CV.pdf" download>
+      Download Research &amp; Public Health CV
+    </a>
+  </div>
   <a class="btn" href="mailto:solicitous77@gmail.com">Send Me an Email</a>
   <a class="btn" href="https://www.linkedin.com/in/emmanuel-owusu-tabiri-94971221b/" target="_blank" rel="noopener noreferrer">View My LinkedIn Profile</a>
   <p class="email">solicitous77@gmail.com</p>
@@ -602,5 +763,6 @@ footer p + p { margin-top: 5px; }
   <p>© 2026 Emmanuel Owusu Tabiri. All rights reserved.</p>
   <p>Project Management · Public Health · Research · Data Analytics · Grants &amp; Partnerships · Evangelism &amp; Missions</p>
 </footer>
+
 </body>
 </html>
