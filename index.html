@@ -1,447 +1,125 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Emmanuel Owusu Tabiri — project management, public health research, data analytics, grants and partnerships, and evangelism and missions.">
+<title>Emmanuel Owusu Tabiri | Project Manager &amp; Public Health Researcher, Ghana</title>
+<meta name="description" content="Project Manager and Public Health Researcher focused on NCDs. Site delivery, research, data analytics, grants and partnerships. Ghana-based, open to global roles.">
 <meta name="theme-color" content="#101e35">
-<title>Emmanuel Owusu Tabiri | Professional Portfolio</title>
-
+<link rel="canonical" href="https://etowusu2.github.io/emmanuel-owusu-tabiri.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Emmanuel Owusu Tabiri | Project Management &amp; Public Health">
+<meta property="og:description" content="Project delivery, NCD research, grants and partnerships. Ghana-based, open to global roles.">
+<meta property="og:url" content="https://etowusu2.github.io/emmanuel-owusu-tabiri.github.io/">
+<!-- Optional: add a 1200x630 image at images/og-card.jpg, then uncomment -->
+<!-- <meta property="og:image" content="https://etowusu2.github.io/emmanuel-owusu-tabiri.github.io/images/og-card.jpg"> -->
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Emmanuel Owusu Tabiri","jobTitle":"Project Manager and Public Health Researcher","url":"https://etowusu2.github.io/emmanuel-owusu-tabiri.github.io/","sameAs":["https://www.linkedin.com/in/emmanuel-owusu-tabiri-94971221b/"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Kwame Nkrumah University of Science and Technology"},"address":{"@type":"PostalAddress","addressCountry":"GH"}}
+</script>
 <style>
-:root {
-  --navy: #101e35;
-  --navy2: #172b49;
-  --gold: #c49a52;
-  --cream: #f7f6f2;
-  --white: #ffffff;
-  --text: #263449;
-  --muted: #718096;
-  --border: #e6e8eb;
+:root{--navy:#101e35;--navy2:#172b49;--gold:#c49a52;--gd:#7a5a1e;--cream:#f7f6f2;--white:#fff;--text:#263449;--muted:#4f5b6d;--border:#e6e8eb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.7;background:var(--white)}
+a{color:inherit;text-decoration:none}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--navy);padding:10px 16px;z-index:200;font-weight:bold}
+.skip:focus{left:10px;top:10px}
+nav{position:sticky;top:0;z-index:100;background:rgba(16,30,53,.98);color:#fff;padding:16px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 3px 14px rgba(0,0,0,.12)}
+.logo{font-size:18px;font-weight:700;white-space:nowrap}.logo span{color:var(--gold)}
+.navlinks{display:flex;flex-wrap:wrap;gap:15px 19px;font-size:12px}
+.navlinks a:hover,.navlinks a:focus-visible{color:var(--gold)}
+.hero{background:linear-gradient(120deg,#101e35,#203958);color:#fff;padding:105px 9% 100px;min-height:570px;display:flex;align-items:center}
+.hero-content{max-width:880px}
+.eyebrow,.section-label{color:var(--gd);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
+.hero .eyebrow,.dark-section .section-label,.contact-section .section-label{color:var(--gold)}
+.eyebrow{margin-bottom:22px}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.12;margin-bottom:18px;letter-spacing:-2px}
+.hero h1 span{color:var(--gold)}
+.hero h2{font-size:clamp(17px,2.5vw,24px);font-weight:400;color:#d9e1ed;margin-bottom:22px}
+.hero p{max-width:720px;color:#d0d9e6;font-size:16px;margin-bottom:30px}
+.btn{display:inline-block;padding:12px 23px;background:var(--gold);color:var(--navy);border:1px solid var(--gold);border-radius:4px;font-size:13px;font-weight:bold;margin:5px 8px 5px 0;transition:.2s}
+.btn:hover{background:#fff;border-color:#fff}
+.btn-outline{border-color:#aebbd0;color:#fff;background:transparent}.btn-outline:hover{color:var(--navy)}
+section{padding:85px 9%;scroll-margin-top:78px}
+.section-label{margin-bottom:10px}
+.section-title{font-size:clamp(27px,4vw,38px);color:var(--navy);line-height:1.25;margin-bottom:18px}
+.section-intro{max-width:780px;color:var(--muted);margin-bottom:38px}
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:55px;align-items:start}
+.about-text p{margin-bottom:17px}
+.info-panel{background:var(--cream);padding:28px;border-left:3px solid var(--gold)}
+.info-panel h3{color:var(--navy);margin-bottom:15px}
+.info-panel p{margin-bottom:13px;font-size:14px}.info-panel strong{color:var(--navy)}
+.dark-section{background:var(--navy);color:#fff}
+.dark-section .section-title{color:#fff}.dark-section .section-intro{color:#c3cedc}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{padding:27px;background:#fff;border:1px solid var(--border);border-radius:6px;transition:transform .2s,border-color .2s;min-width:0}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.dark-section .card{background:var(--navy2);border-color:#30435d}
+.card-number{color:var(--gd);font-size:13px;font-weight:bold;letter-spacing:2px;margin-bottom:13px}
+.dark-section .card-number{color:var(--gold)}
+.card h3{color:var(--navy);font-size:19px;margin-bottom:12px}.dark-section .card h3{color:#fff}
+.card p{font-size:14px;color:var(--muted)}.dark-section .card p{color:#c9d3e0}
+.card ul{margin:13px 0 0 18px;font-size:13px;color:var(--muted)}.dark-section .card ul{color:#c9d3e0}
+.card li{margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.tag{padding:5px 11px;font-size:11px;background:#f1eee6;color:var(--navy);border-radius:3px}
+.experience-item{border-left:2px solid var(--gold);padding:0 0 32px 25px;margin-left:8px;position:relative}
+.experience-item:last-child{padding-bottom:0}
+.experience-item:before{content:"";position:absolute;left:-7px;top:5px;height:12px;width:12px;border-radius:50%;background:var(--gold)}
+.experience-item h3{color:#fff;margin-bottom:4px}
+.experience-item .meta{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:.4px}
+.experience-item p{color:#c9d3e0;font-size:14px;margin-top:7px}
+.experience-item .organisation{color:#e4eaf2;font-weight:bold}
+.experience-item ul{margin:8px 0 0 18px;color:#c9d3e0;font-size:14px}
+.education-card{background:var(--cream);padding:22px;border-radius:5px;border-top:3px solid var(--gold)}
+.education-card h3{color:var(--navy);font-size:17px}
+.education-card p{color:var(--muted);font-size:13px;margin-top:6px}
+.stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+.stat{background:var(--cream);border-top:3px solid var(--gold);padding:18px;text-align:center}
+.stat strong{display:block;color:var(--navy);font-size:27px;line-height:1.2}
+.stat span{display:block;color:var(--muted);font-size:12px;margin-top:7px}
+.outreach-note{font-size:12px;color:var(--muted);margin-top:18px}
+.mission-gallery{margin-top:45px}
+.mission-gallery h3{color:var(--navy);margin-bottom:10px}
+.mission-gallery .section-intro{margin-bottom:22px}
+.mission-gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.mission-photo{overflow:hidden;border-radius:6px;background:var(--cream);border:1px solid var(--border)}
+.mission-photo img{width:100%;height:280px;object-fit:cover;display:block;transition:transform .3s}
+.mission-photo:hover img{transform:scale(1.04)}
+.mission-photo p{padding:12px 15px;font-size:13px}
+.contact-section{background:linear-gradient(120deg,#101e35,#203958);color:#fff;text-align:center}
+.contact-section .section-title{color:#fff}
+.contact-section p{color:#d0d9e6;max-width:700px;margin:0 auto 25px}
+.contact-section .email{margin-top:22px;font-size:14px}
+footer{background:#0b1628;color:#b8c5d5;text-align:center;padding:25px;font-size:12px}
+footer p+p{margin-top:5px}
+@media(max-width:900px){
+ nav{flex-direction:column;align-items:flex-start;gap:10px}
+ .navlinks{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+ .navlinks a{white-space:nowrap;flex:none}
 }
-
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-html { scroll-behavior: smooth; scroll-padding-top: 85px; }
-
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  color: var(--text);
-  line-height: 1.7;
-  background: var(--white);
+@media(max-width:760px){
+ .hero{padding:75px 7%;min-height:500px}
+ section{padding:65px 7%}
+ .about-grid,.grid{grid-template-columns:1fr;gap:18px}
+ .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-
-a { color: inherit; text-decoration: none; }
-
-a:focus-visible {
-  outline: 3px solid var(--gold);
-  outline-offset: 4px;
+@media(max-width:420px){
+ nav{padding:14px 6%}.logo{font-size:16px}
+ .hero h1{letter-spacing:-1px}.stat{padding:14px 9px}
 }
-
-nav {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(16,30,53,.98);
-  color: white;
-  padding: 16px 7%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  box-shadow: 0 3px 14px rgba(0,0,0,.12);
-}
-
-.logo { font-size: 18px; font-weight: 700; white-space: nowrap; }
-.logo span { color: var(--gold); }
-
-.navlinks {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 15px 19px;
-  font-size: 12px;
-}
-
-.navlinks a { transition: color .2s; }
-.navlinks a:hover, .navlinks a:focus-visible { color: var(--gold); }
-
-.hero {
-  background: linear-gradient(120deg, #101e35, #203958);
-  color: white;
-  padding: 105px 9% 100px;
-  min-height: 570px;
-  display: flex;
-  align-items: center;
-}
-
-.hero-content { max-width: 880px; }
-
-.eyebrow, .section-label {
-  color: var(--gold);
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font-size: 12px;
-  font-weight: bold;
-}
-
-.eyebrow { margin-bottom: 22px; }
-
-.hero h1 {
-  font-size: clamp(38px, 6vw, 68px);
-  line-height: 1.12;
-  margin-bottom: 18px;
-  letter-spacing: -2px;
-}
-
-.hero h1 span { color: var(--gold); }
-
-.hero h2 {
-  font-size: clamp(17px, 2.5vw, 24px);
-  font-weight: 400;
-  color: #d9e1ed;
-  margin-bottom: 22px;
-}
-
-.hero p {
-  max-width: 720px;
-  color: #c6d0df;
-  font-size: 16px;
-  margin-bottom: 30px;
-}
-
-.btn {
-  display: inline-block;
-  padding: 12px 23px;
-  background: var(--gold);
-  color: var(--navy);
-  border: 1px solid var(--gold);
-  border-radius: 4px;
-  font-size: 13px;
-  font-weight: bold;
-  margin: 5px 8px 5px 0;
-  transition: .2s;
-}
-
-.btn:hover { background: white; border-color: white; }
-.btn-outline { border: 1px solid #aebbd0; color: white; background: transparent; }
-.btn-outline:hover { color: var(--navy); }
-
-section {
-  padding: 85px 9%;
-  scroll-margin-top: 78px;
-}
-
-.section-label { margin-bottom: 10px; }
-
-.section-title {
-  font-size: clamp(27px, 4vw, 38px);
-  color: var(--navy);
-  line-height: 1.25;
-  margin-bottom: 18px;
-}
-
-.section-intro {
-  max-width: 780px;
-  color: var(--muted);
-  margin-bottom: 38px;
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 55px;
-  align-items: start;
-}
-
-.about-text p { margin-bottom: 17px; }
-
-.info-panel {
-  background: var(--cream);
-  padding: 28px;
-  border-left: 3px solid var(--gold);
-}
-
-.info-panel h3 { color: var(--navy); margin-bottom: 15px; }
-.info-panel p { margin-bottom: 13px; font-size: 14px; }
-.info-panel strong { color: var(--navy); }
-
-.dark-section { background: var(--navy); color: white; }
-.dark-section .section-title { color: white; }
-.dark-section .section-intro { color: #b8c5d5; }
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
-}
-
-.card {
-  padding: 27px;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  transition: transform .2s, border-color .2s;
-  min-width: 0;
-}
-
-.card:hover { transform: translateY(-4px); border-color: var(--gold); }
-
-.dark-section .card {
-  background: var(--navy2);
-  border-color: #30435d;
-}
-
-.card-number {
-  color: var(--gold);
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  margin-bottom: 13px;
-}
-
-.card h3 {
-  color: var(--navy);
-  font-size: 19px;
-  margin-bottom: 12px;
-}
-
-.dark-section .card h3 { color: white; }
-
-.card p { font-size: 14px; color: var(--muted); }
-.dark-section .card p { color: #c0ccda; }
-
-.card ul {
-  margin: 13px 0 0 18px;
-  font-size: 13px;
-  color: var(--muted);
-}
-
-.dark-section .card ul { color: #c0ccda; }
-
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 9px;
-  margin-top: 18px;
-}
-
-.tag {
-  padding: 5px 11px;
-  font-size: 11px;
-  background: #f1eee6;
-  color: var(--navy);
-  border-radius: 3px;
-}
-
-.experience-item {
-  border-left: 2px solid var(--gold);
-  padding: 0 0 32px 25px;
-  margin-left: 8px;
-  position: relative;
-}
-
-.experience-item:last-child { padding-bottom: 0; }
-
-.experience-item:before {
-  content: "";
-  position: absolute;
-  left: -7px;
-  top: 5px;
-  height: 12px;
-  width: 12px;
-  border-radius: 50%;
-  background: var(--gold);
-}
-
-.experience-item h3 { color: white; margin-bottom: 4px; }
-
-.experience-item .meta {
-  color: var(--gold);
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: .4px;
-}
-
-.experience-item p {
-  color: #c0ccda;
-  font-size: 14px;
-  margin-top: 7px;
-}
-
-.experience-item .organisation {
-  color: #e4eaf2;
-  font-weight: bold;
-}
-
-.education-card {
-  background: var(--cream);
-  padding: 22px;
-  border-radius: 5px;
-  border-top: 3px solid var(--gold);
-}
-
-.education-card h3 { color: var(--navy); font-size: 17px; }
-
-.education-card p {
-  color: var(--muted);
-  font-size: 13px;
-  margin-top: 6px;
-}
-
-.stat-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 24px;
-}
-
-.stat {
-  background: var(--cream);
-  border-top: 3px solid var(--gold);
-  padding: 18px;
-  text-align: center;
-}
-
-.stat strong {
-  display: block;
-  color: var(--navy);
-  font-size: 27px;
-  line-height: 1.2;
-}
-
-.stat span {
-  display: block;
-  color: var(--muted);
-  font-size: 12px;
-  margin-top: 7px;
-}
-
-.outreach-note {
-  font-size: 12px;
-  color: var(--muted);
-  margin-top: 18px;
-}
-
-/* Mission photo gallery */
-
-.mission-gallery {
-  margin-top: 45px;
-}
-
-.mission-gallery h3 {
-  color: var(--navy);
-  margin-bottom: 10px;
-}
-
-.mission-gallery .section-intro {
-  margin-bottom: 22px;
-}
-
-.mission-gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 20px;
-}
-
-.mission-photo {
-  overflow: hidden;
-  border-radius: 6px;
-  background: var(--cream);
-  border: 1px solid var(--border);
-}
-
-.mission-photo img {
-  width: 100%;
-  height: 280px;
-  object-fit: cover;
-  display: block;
-  transition: transform .3s;
-}
-
-.mission-photo:hover img {
-  transform: scale(1.04);
-}
-
-.mission-photo p {
-  padding: 12px 15px;
-  color: var(--text);
-  font-size: 13px;
-}
-
-.contact-section {
-  background: linear-gradient(120deg, #101e35, #203958);
-  color: white;
-  text-align: center;
-}
-
-.contact-section h2 { color: white; }
-
-.contact-section p {
-  color: #c5cfdd;
-  max-width: 700px;
-  margin: 0 auto 25px;
-}
-
-.contact-section .email {
-  margin-top: 22px;
-  font-size: 14px;
-}
-
-footer {
-  background: #0b1628;
-  color: #aebbd0;
-  text-align: center;
-  padding: 25px;
-  font-size: 12px;
-}
-
-footer p + p { margin-top: 5px; }
-
-@media(max-width: 900px) {
-  nav { align-items: flex-start; flex-direction: column; }
-  .navlinks { gap: 12px 16px; }
-}
-
-@media(max-width: 760px) {
-  .hero { padding: 75px 7%; min-height: 500px; }
-  section { padding: 65px 7%; }
-  .about-grid, .grid { grid-template-columns: 1fr; gap: 18px; }
-  .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
-@media(max-width: 420px) {
-  nav { padding: 14px 6%; }
-  .logo { font-size: 16px; }
-  .navlinks { font-size: 11px; gap: 10px 13px; }
-  .hero h1 { letter-spacing: -1px; }
-  .stat { padding: 14px 9px; }
-}
-
-@media(prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after {
-    transition-duration: .01ms !important;
-    animation-duration: .01ms !important;
-  }
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 </style>
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <nav aria-label="Main navigation">
   <a class="logo" href="#top" aria-label="Emmanuel Owusu Tabiri, home">EMMANUEL <span>OWUSU TABIRI</span></a>
   <div class="navlinks">
-    <a href="#about">About</a>
-    <a href="#expertise">Expertise</a>
-    <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
-    <a href="#missions">Evangelism &amp; Missions</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#publications">Research Outputs</a>
-    <a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#missions">Evangelism &amp; Missions</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#publications">Research Outputs</a><a href="#contact">Contact</a>
   </div>
 </nav>
 
@@ -449,47 +127,24 @@ footer p + p { margin-top: 5px; }
   <div class="hero-content">
     <div class="eyebrow">Professional Portfolio · Ghana · Open to Global Opportunities</div>
     <h1>Emmanuel Owusu <span>Tabiri</span></h1>
-    <h2>Project Management | Public Health &amp; Research | Data Analytics | Grants &amp; Partnerships</h2>
-    <p>
-      A multidisciplinary professional bringing together project delivery, public health research,
-      data-informed decision-making, institutional partnerships and community-focused service.
-      Also engaged in evangelism, missions and faith-based programme coordination.
-    </p>
+    <h2>Project Manager and Public Health Researcher | NCDs</h2>
+    <p>Project Manager and Public Health Researcher focused on non-communicable diseases. I have coordinated day-to-day delivery of a GH₵25 million, eight-house residential development in Kumasi, and I bring the same discipline to research, data analytics, grants and partnerships. Open to programme, research and grants roles with international organisations.</p>
     <a class="btn" href="#projects">Explore My Work</a>
     <a class="btn btn-outline" href="#contact">Get in Touch</a>
   </div>
 </header>
 
+<main id="main">
 <section id="about">
   <div class="section-label">01 / Introduction</div>
   <h2 class="section-title">About Me</h2>
   <div class="about-grid">
     <div class="about-text">
-      <p>
-        I am Emmanuel Owusu Tabiri, a multidisciplinary professional with academic and practical
-        experience spanning project management, public health, medical laboratory science,
-        research, data analysis, grants and partnerships, and community engagement.
-      </p>
-      <p>
-        My professional interests focus on translating evidence into practical interventions,
-        coordinating projects, strengthening programme delivery, building institutional
-        collaborations and using data to inform decisions. My project experience includes
-        construction, research and development-oriented activities.
-      </p>
-      <p>
-        My public health interests include epidemiology and non-communicable diseases,
-        particularly diabetes, chronic kidney disease and cardiometabolic risk. I have also
-        supported qualitative research and field-based data collection.
-      </p>
-      <p>
-        Alongside my professional work, I participate in evangelism and missions through
-        outreach organisation, community mobilisation and faith-based programme coordination,
-        including mission involvement in Mozambique.
-      </p>
-      <p>
-        I am interested in opportunities that connect research, policy, implementation and
-        development, particularly across Ghana and sub-Saharan Africa.
-      </p>
+      <p>I am Emmanuel Owusu Tabiri, a multidisciplinary professional with academic and practical experience spanning project management, public health, medical laboratory science, research, data analysis, grants and partnerships, and community engagement.</p>
+      <p>I have managed day-to-day delivery on a multi-building residential development in Kumasi, coordinating multiple trades, materials and reporting, and I bring the same discipline to public health research and programme delivery.</p>
+      <p>My public health interests include epidemiology and non-communicable diseases, particularly diabetes, chronic kidney disease and cardiometabolic risk. I have also supported qualitative research and field-based data collection.</p>
+      <p>Alongside my professional work, I participate in evangelism and missions through outreach organisation, community mobilisation and faith-based programme coordination, including mission involvement in Mozambique.</p>
+      <p>I am interested in opportunities that connect research, policy, implementation and development, particularly across Ghana and sub-Saharan Africa.</p>
     </div>
     <aside class="info-panel">
       <h3>Professional Profile</h3>
@@ -507,41 +162,13 @@ footer p + p { margin-top: 5px; }
 <section id="expertise" class="dark-section">
   <div class="section-label">02 / What I Do</div>
   <h2 class="section-title">Areas of Expertise</h2>
-  <p class="section-intro">
-    Five complementary areas shape my work across project delivery, evidence generation,
-    institutional collaboration and community engagement.
-  </p>
+  <p class="section-intro">Five complementary areas shape my work across project delivery, evidence generation, institutional collaboration and community engagement.</p>
   <div class="grid">
-    <article class="card">
-      <div class="card-number">01</div>
-      <h3>Project Management &amp; Development</h3>
-      <p>Project planning, coordination, implementation monitoring, stakeholder engagement, reporting and delivery support across project environments.</p>
-      <div class="tags"><span class="tag">Project Planning</span><span class="tag">MS Project</span><span class="tag">Coordination</span><span class="tag">Monitoring</span><span class="tag">Reporting</span></div>
-    </article>
-    <article class="card">
-      <div class="card-number">02</div>
-      <h3>Public Health, Epidemiology &amp; Research</h3>
-      <p>Epidemiological research, NCDs, research methods, evidence synthesis, health systems and community health research.</p>
-      <div class="tags"><span class="tag">Epidemiology</span><span class="tag">NCDs</span><span class="tag">Research Methods</span><span class="tag">Global Health</span></div>
-    </article>
-    <article class="card">
-      <div class="card-number">03</div>
-      <h3>Data Analytics</h3>
-      <p>Research data management, data cleaning, statistical analysis, interpretation, visualisation and evidence-based reporting.</p>
-      <div class="tags"><span class="tag">Stata</span><span class="tag">SPSS</span><span class="tag">Excel</span><span class="tag">Power BI</span></div>
-    </article>
-    <article class="card">
-      <div class="card-number">04</div>
-      <h3>Grants &amp; Partnerships</h3>
-      <p>Funding opportunity research, proposal development support, partnership building and institutional collaboration.</p>
-      <div class="tags"><span class="tag">Grant Development</span><span class="tag">Proposal Writing</span><span class="tag">Partnerships</span><span class="tag">Collaboration</span></div>
-    </article>
-    <article class="card">
-      <div class="card-number">05</div>
-      <h3>Evangelism, Missions &amp; Faith-Based Leadership</h3>
-      <p>Evangelistic outreach organisation, community engagement and mobilisation, mission involvement and faith-based programme coordination.</p>
-      <div class="tags"><span class="tag">Evangelism</span><span class="tag">Missions</span><span class="tag">Outreach Coordination</span><span class="tag">Community Engagement</span></div>
-    </article>
+    <article class="card"><div class="card-number">01</div><h3>Project Management &amp; Development</h3><p>Project planning, contractor coordination, materials planning, implementation monitoring, stakeholder engagement and reporting.</p><div class="tags"><span class="tag">Project Planning</span><span class="tag">MS Project</span><span class="tag">Coordination</span><span class="tag">Monitoring</span><span class="tag">Reporting</span></div></article>
+    <article class="card"><div class="card-number">02</div><h3>Public Health, Epidemiology &amp; Research</h3><p>Epidemiological research, NCDs, research methods, evidence synthesis, health systems and community health research.</p><div class="tags"><span class="tag">Epidemiology</span><span class="tag">NCDs</span><span class="tag">Research Methods</span><span class="tag">Global Health</span></div></article>
+    <article class="card"><div class="card-number">03</div><h3>Data Analytics</h3><p>Research data management, data cleaning, statistical analysis, interpretation, visualisation and evidence-based reporting.</p><div class="tags"><span class="tag">Stata</span><span class="tag">SPSS</span><span class="tag">Excel</span><span class="tag">Power BI</span></div></article>
+    <article class="card"><div class="card-number">04</div><h3>Grants &amp; Partnerships</h3><p>Funding opportunity research, proposal development support, partnership building and institutional collaboration.</p><div class="tags"><span class="tag">Grant Development</span><span class="tag">Proposal Writing</span><span class="tag">Partnerships</span><span class="tag">Collaboration</span></div></article>
+    <article class="card"><div class="card-number">05</div><h3>Evangelism, Missions &amp; Faith-Based Leadership</h3><p>Evangelistic outreach organisation, community engagement and mobilisation, mission involvement and faith-based programme coordination.</p><div class="tags"><span class="tag">Evangelism</span><span class="tag">Missions</span><span class="tag">Outreach Coordination</span><span class="tag">Community Engagement</span></div></article>
   </div>
 </section>
 
@@ -554,25 +181,31 @@ footer p + p { margin-top: 5px; }
       <div class="card-number">PUBLIC HEALTH RESEARCH</div>
       <h3>Diabetes and Kidney Disease Awareness in Ghana</h3>
       <p>Comparative cross-sectional research examining awareness of the relationship between diabetes and chronic kidney disease among patients in two healthcare settings in Ghana.</p>
-      <ul><li>Study sample: 140 participants.</li><li>Hospital-based comparative research.</li><li>Statistical analysis using Stata and SPSS.</li><li>Manuscript under journal consideration.</li></ul>
+      <ul><li>Study sample: 140 participants.</li><li>Hospital-based comparative research.</li><li>Statistical analysis using Stata and SPSS.</li><li>Manuscript under journal consideration.</li><!-- TODO: add key findings and your role in the analysis --></ul>
     </article>
     <article class="card">
       <div class="card-number">COMMUNITY HEALTH RESEARCH</div>
       <h3>Cardiometabolic Risk Profiles in Hyrieso</h3>
       <p>Community-based research in Hyrieso, Kintampo, Ghana, examining cardiometabolic indicators and population health characteristics.</p>
-      <ul><li>Community outreach and data collection.</li><li>Blood pressure and glucose measurements.</li><li>Research concept and manuscript development.</li></ul>
+      <ul><li>Community outreach and data collection.</li><li>Blood pressure and glucose measurements.</li><li>Research concept and manuscript development.</li><!-- TODO (only if true): add a line on ethical approval and consent, and that screening was kept separate from the evangelism --></ul>
     </article>
     <article class="card">
       <div class="card-number">PROJECT MANAGEMENT</div>
-      <h3>Multi-site Construction Project</h3>
-      <p>Project management experience at Palladium Company Ltd involving a multi-site construction project valued at approximately GH₵25 million.</p>
-      <ul><li>Project coordination and implementation.</li><li>Scheduling and progress monitoring.</li><li>Project planning and reporting.</li></ul>
+      <h3>Eight-House Residential Development, Kumasi</h3>
+      <p>Day-to-day delivery of a residential development of about eight houses (project valued at approximately GH₵25 million), coordinating 10 to 25 workers on site across multiple trades.</p>
+      <ul>
+        <li>Planned and monitored work sequencing across trades, and flagged a carpentry bottleneck affecting slab casting, recommending additional carpenters.</li>
+        <li>Forecast cement needs from actual usage: 269 bags went into two slab floors, so I projected over 500 more for the remaining four and requested delivery ahead of casting.</li>
+        <li>Tracked deliveries and followed up short supplies; recorded receipts of 5,600 bags of cement and over 35,000 blocks (17 March to 1 November 2025).</li>
+        <li>Prepared daily, weekly and monthly reports on workforce, progress, materials and risks.</li>
+        <li>Introduced safety recommendations, including an on-site first-aid kit and vegetation control, and designed a digital daily-reporting form.</li>
+      </ul>
     </article>
     <article class="card">
       <div class="card-number">GRANTS &amp; DEVELOPMENT</div>
       <h3>Research Partnerships and Programme Development</h3>
-      <p>Work involving partnership development, funding opportunity identification, proposal development and research collaboration through DIaDeRC.</p>
-      <ul><li>Grant opportunity research.</li><li>Proposal development support.</li><li>Research and institutional partnerships.</li></ul>
+      <p>Partnership development, funding opportunity identification, proposal development and research collaboration through DIaDeRC.</p>
+      <ul><li>Grant opportunity research.</li><li>Proposal development support.</li><li>Research and institutional partnerships.</li><!-- TODO: add proposals prepared or funds sought --></ul>
     </article>
   </div>
 </section>
@@ -580,7 +213,7 @@ footer p + p { margin-top: 5px; }
 <section id="experience" class="dark-section">
   <div class="section-label">04 / Career Journey</div>
   <h2 class="section-title">Professional Experience</h2>
-  <p class="section-intro">Experience across research, healthcare, project coordination, data collection and development initiatives.</p>
+  <p class="section-intro">Experience across project delivery, research, healthcare, data collection and development initiatives, newest first.</p>
 
   <div class="experience-item">
     <div class="meta">JULY 2026 – PRESENT</div>
@@ -589,28 +222,28 @@ footer p + p { margin-top: 5px; }
     <p>Supporting funding opportunity identification, proposal development, institutional partnerships and research development initiatives.</p>
   </div>
   <div class="experience-item">
-    <div class="meta">2026 – PRESENT</div>
+    <div class="meta"><!-- TODO: add start month --> 2026 – PRESENT</div>
     <h3>Qualitative Transcriber &amp; Field Interviewer</h3>
     <p class="organisation">Ipsos Ghana</p>
     <p>Supporting qualitative research through transcription, transcript editing and field-based interview data collection.</p>
   </div>
   <div class="experience-item">
-    <div class="meta">MARCH – JUNE 2025</div>
+    <div class="meta">APRIL – DECEMBER 2026</div>
+    <h3>Project Manager</h3>
+    <p class="organisation">Trunk and Bolt Construction Ltd · Chase Project, KNUST</p>
+    <p>Project coordination and implementation on the Chase Project at KNUST in the construction sector.</p><!-- TODO: add scope and results -->
+  </div>
+  <div class="experience-item">
+    <div class="meta">MARCH – NOVEMBER 2025</div>
+    <h3>Project Manager</h3>
+    <p class="organisation">Palladium Construction Company · Ahodwo, Kumasi</p>
+    <p>Managed day-to-day delivery of a multi-building residential development of about eight houses, coordinating masons, carpenters, steel binders, plumbers, electricians, roofers, painters and tilers (typically 10 to 25 workers on site). Delivery progressed from foundations and slab casting through to roofing, plastering, services and finishes. Reported progress, materials and risks to the company's leadership through daily, weekly and monthly reports.</p>
+  </div>
+  <div class="experience-item">
+    <div class="meta">MARCH – JUNE 2025 · REMOTE</div>
     <h3>Research Assistant</h3>
     <p class="organisation">Penuel-Charis Consultancy · Hohoe</p>
     <p>Supported research activities, data collection and research-related assignments.</p>
-  </div>
-  <div class="experience-item">
-    <div class="meta">PROJECT MANAGEMENT EXPERIENCE</div>
-    <h3>Project Manager</h3>
-    <p class="organisation">Palladium Company Ltd</p>
-    <p>Project management experience on a multi-site construction project valued at approximately GH₵25 million, including coordination, scheduling, implementation monitoring and reporting.</p>
-  </div>
-  <div class="experience-item">
-    <div class="meta">CONSTRUCTION PROJECT EXPERIENCE</div>
-    <h3>Project Manager</h3>
-    <p class="organisation">Trunk and Bolt Construction Ltd</p>
-    <p>Separate project management experience involving project coordination and implementation in the construction sector.</p>
   </div>
   <div class="experience-item">
     <div class="meta">NOVEMBER 2022 – NOVEMBER 2023</div>
@@ -623,17 +256,12 @@ footer p + p { margin-top: 5px; }
 <section id="missions">
   <div class="section-label">05 / Community &amp; Faith-Based Service</div>
   <h2 class="section-title">Evangelism &amp; Missions</h2>
-  <p class="section-intro">
-    My involvement in evangelism and missions includes programme coordination, evangelistic
-    outreach organisation, community engagement and mobilisation, and participation in
-    faith-based initiatives. This work complements my wider interest in service and community development.
-  </p>
-
+  <p class="section-intro">My involvement in evangelism and missions includes programme coordination, evangelistic outreach organisation, community engagement and mobilisation, and participation in faith-based initiatives. This work complements my wider interest in service and community development.</p>
   <div class="grid">
     <article class="card">
       <div class="card-number">MISSION INVOLVEMENT</div>
       <h3>Salvation for the Nations International</h3>
-      <p>Programme coordination and mission involvement in Mozambique, including Gorongosa, as part of community-focused evangelism and mission activities.</p>
+      <p>Programme coordination and mission involvement in Mozambique, including Gorongosa, as part of community-focused evangelism and mission activities.</p><!-- TODO: add your coordination role (team size, logistics) -->
       <div class="tags"><span class="tag">Mozambique</span><span class="tag">Gorongosa</span><span class="tag">Mission Coordination</span></div>
     </article>
     <article class="card">
@@ -647,35 +275,16 @@ footer p + p { margin-top: 5px; }
   <div class="mission-gallery">
     <h3>Mission Photo Gallery</h3>
     <p class="section-intro">Selected photographs from evangelism, missions and community outreach activities.</p>
-<div class="mission-gallery-grid">
-
-  <article class="mission-photo">
-    <img src="imagesmissionsmission-1.jpg.jpeg" alt="Mission and evangelism outreach">
-    <p>Mission and evangelism outreach</p>
-  </article>
-
-  <article class="mission-photo">
-    <img src="images/missions/mission-1.jpg.jpeg" alt="Mission outreach photograph 2">
-    <p>Mission outreach</p>
-  </article>
-
-  <article class="mission-photo">
-    <img src="images/missions/mission-2.jpg.jpeg" alt="Mission outreach photograph 3">
-    <p>Evangelism and community outreach</p>
-  </article>
-
-  <article class="mission-photo">
-    <img src="images/missions/mission-3.jpg.jpeg" alt="Mission outreach photograph 4">
-    <p>Community mission activities</p>
-  </article>
-
-</div>
-
-</div>
+    <div class="mission-gallery-grid" id="gallery">
+      <article class="mission-photo"><img src="images/missions/mission-1.jpg.jpeg" data-alts="images/missions/mission-1.jpg|images/missions/mission-1.jpeg|images/missions/mission-0.jpg.jpeg" alt="Evangelism outreach during a mission" loading="lazy"><p>Mission and evangelism outreach</p></article>
+      <article class="mission-photo"><img src="images/missions/mission-1.jpg.jpeg" data-alts="images/missions/mission-1.jpg|images/missions/mission-1.jpeg" alt="Mission outreach activity" loading="lazy"><p>Mission outreach</p></article>
+      <article class="mission-photo"><img src="images/missions/mission-2.jpg.jpeg" data-alts="images/missions/mission-2.jpg|images/missions/mission-2.jpeg" alt="Evangelism and community outreach" loading="lazy"><p>Evangelism and community outreach</p></article>
+      <article class="mission-photo"><img src="images/missions/mission-3.jpg.jpeg" data-alts="images/missions/mission-3.jpg|images/missions/mission-3.jpeg" alt="Community mission activities" loading="lazy"><p>Community mission activities</p></article>
+    </div>
   </div>
 
-  <h3 style="color:var(--navy); margin:38px 0 14px;">Selected Outreach Records</h3>
-  <p class="section-intro" style="margin-bottom:18px;">Reported attendance and recorded salvation decisions from selected outreach activities.</p>
+  <h3 style="color:var(--navy);margin:38px 0 14px">Selected Outreach Records</h3>
+  <p class="section-intro" style="margin-bottom:18px">Reported attendance and recorded salvation decisions from selected outreach activities.</p>
   <div class="stat-grid">
     <div class="stat"><strong>615</strong><span>Tafo outreach attendees</span></div>
     <div class="stat"><strong>560</strong><span>3koso Grounds attendees</span></div>
@@ -686,10 +295,9 @@ footer p + p { margin-top: 5px; }
     <div class="stat"><strong>50</strong><span>Recorded salvation decisions at Bekwai</span></div>
     <div class="stat"><strong>~25</strong><span>People reported to have given their lives to Christ during Hyrieso mission outreach</span></div>
   </div>
-
   <p class="outreach-note">The figures are presented as reported outreach records. Attendance and recorded decisions are distinct measures and should not be interpreted as independently verified outcomes.</p>
 
-  <article class="card" style="margin-top:22px;">
+  <article class="card" style="margin-top:22px">
     <div class="card-number">HYRIESO COMMUNITY MISSION</div>
     <h3>Evangelism alongside Community Engagement in Hyrieso</h3>
     <p>Mission and preaching activities also took place in Hyrieso, alongside the community cardiometabolic research engagement. Approximately 25 people were reported to have given their lives to Christ. Seven new people were subsequently reported to have attended the Church of Deeper Life the following Sunday.</p>
@@ -701,28 +309,11 @@ footer p + p { margin-top: 5px; }
   <h2 class="section-title">Education &amp; Qualifications</h2>
   <p class="section-intro">Academic training across project management, public health, medical laboratory science and accounting.</p>
   <div class="grid">
-    <div class="education-card">
-      <h3>MSc Project Management</h3>
-      <p>Kwame Nkrumah University of Science and Technology (KNUST)</p>
-      <p>2024–2025</p>
-      <p>GetFund Scholarship</p>
-    </div>
-    <div class="education-card">
-      <h3>Master of Public Health (MPH)</h3>
-      <p>Global Health &amp; Non-Communicable Diseases</p>
-      <p>Kwame Nkrumah University of Science and Technology</p>
-      <p>Mastercard Foundation Scholarship</p>
-    </div>
-    <div class="education-card">
-      <h3>BSc Medical Laboratory Technology</h3>
-      <p>Kwame Nkrumah University of Science and Technology</p>
-      <p>2018–2022</p>
-      <p>Ghana Secretariat Scholarship</p>
-    </div>
-    <div class="education-card">
-      <h3>HND Accounting with Computing</h3>
-      <p>Kumasi Technical University</p>
-    </div>
+    <div class="education-card"><h3>MSc Project Management</h3><p>Kwame Nkrumah University of Science and Technology (KNUST)</p><p>2024–2025</p><p>GetFund Scholarship</p></div>
+    <div class="education-card"><h3>Master of Public Health (MPH)</h3><p>Global Health &amp; Non-Communicable Diseases</p><p>Kwame Nkrumah University of Science and Technology</p><p>Mastercard Foundation Scholarship</p><!-- TODO: add MPH years and thesis title --></div>
+    <div class="education-card"><h3>BSc Medical Laboratory Technology</h3><p>Kwame Nkrumah University of Science and Technology</p><p>2018–2022</p><p>Ghana Secretariat Scholarship</p></div>
+    <div class="education-card"><h3>HND Accounting with Computing</h3><p>Kumasi Technical University</p><p>2019–2022 (concurrent with the BSc)</p></div>
+    <div class="education-card"><h3>Licensed Medical Laboratory Scientist</h3><p>Professional licence to practise in Ghana</p><!-- TODO: add licensing body and year if you wish --></div>
   </div>
 </section>
 
@@ -730,7 +321,7 @@ footer p + p { margin-top: 5px; }
   <div class="section-label">07 / Technical Capabilities</div>
   <h2 class="section-title">Skills &amp; Tools</h2>
   <div class="grid">
-    <article class="card"><h3>Project Management</h3><div class="tags"><span class="tag">MS Project</span><span class="tag">Project Planning</span><span class="tag">Coordination</span><span class="tag">Monitoring</span><span class="tag">Reporting</span></div></article>
+    <article class="card"><h3>Project Management</h3><div class="tags"><span class="tag">MS Project</span><span class="tag">Project Planning</span><span class="tag">Coordination</span><span class="tag">Contractor Coordination</span><span class="tag">Materials Planning</span><span class="tag">Monitoring</span><span class="tag">Reporting</span></div></article>
     <article class="card"><h3>Research &amp; Statistics</h3><div class="tags"><span class="tag">Stata</span><span class="tag">SPSS</span><span class="tag">GraphPad Prism</span><span class="tag">Research Methods</span><span class="tag">Qualitative Research</span></div></article>
     <article class="card"><h3>Data &amp; Reporting</h3><div class="tags"><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">KoboCollect</span><span class="tag">Google Forms</span><span class="tag">Data Management</span></div></article>
     <article class="card"><h3>Grants &amp; Programme Development</h3><div class="tags"><span class="tag">Grant Research</span><span class="tag">Proposal Development</span><span class="tag">Partnerships</span><span class="tag">Stakeholder Engagement</span></div></article>
@@ -742,46 +333,47 @@ footer p + p { margin-top: 5px; }
   <div class="section-label">08 / Research Outputs</div>
   <h2 class="section-title">Publications &amp; Presentations</h2>
   <div class="grid">
-    <article class="card">
-      <div class="card-number">MANUSCRIPT</div>
-      <h3>Diabetes and Kidney Disease Awareness in Ghana</h3>
-      <p>Research manuscript based on comparative findings from two healthcare settings. Under journal consideration.</p>
-    </article>
-    <article class="card">
-      <div class="card-number">CONFERENCE SUBMISSION</div>
-      <h3>Diabetes and Kidney Disease in Ghana</h3>
-      <p>Research poster submitted to the Noguchi Memorial Institute for Medical Research Annual Research Meeting 2026.</p>
-    </article>
+    <article class="card"><div class="card-number">MANUSCRIPT</div><h3>Diabetes and Kidney Disease Awareness in Ghana</h3><p>Research manuscript based on comparative findings from two healthcare settings. Under journal consideration.</p></article>
+    <article class="card"><div class="card-number">CONFERENCE SUBMISSION</div><h3>Diabetes and Kidney Disease in Ghana</h3><p>Research poster submitted to the Noguchi Memorial Institute for Medical Research Annual Research Meeting 2026.</p></article>
   </div>
 </section>
 
 <section id="contact" class="contact-section">
   <div class="section-label">09 / Let's Connect</div>
   <h2 class="section-title">Let's Work Together</h2>
-  <p>
-    I welcome opportunities in project management, public health research, data analytics,
-    programme development, grants and institutional partnerships, as well as appropriate
-    community and mission collaborations. I am open to professional collaborations and
-    relevant international opportunities.
-  </p>
+  <p>I welcome opportunities in project management, public health research, data analytics, programme development, grants and institutional partnerships, as well as appropriate community and mission collaborations, and relevant international opportunities.</p>
   <div class="cv-downloads">
-    <a class="btn" href="Emmanuel_Owusu_Tabiri_Project_Management_CV.pdf" download>
-      Download Project Management CV
-    </a>
-    <a class="btn" href="Emmanuel_Owusu_Tabiri_Research_Public_Health_CV.pdf" download>
-      Download Research &amp; Public Health CV
-    </a>
+    <a class="btn" href="Emmanuel_Owusu_Tabiri_Project_Management_CV.pdf" download>Download Project Management CV</a>
+    <a class="btn" href="Emmanuel_Owusu_Tabiri_Research_Public_Health_CV.pdf" download>Download Research &amp; Public Health CV</a>
   </div>
-  <a class="btn" href="mailto:solicitous77@gmail.com">Send Me an Email</a>
+  <!-- REPLACE the email below in BOTH places with your professional address -->
+  <a class="btn" href="mailto:emmanuel.tabiri@gmail.com">Send Me an Email</a>
   <a class="btn" href="https://www.linkedin.com/in/emmanuel-owusu-tabiri-94971221b/" target="_blank" rel="noopener noreferrer">View My LinkedIn Profile</a>
-  <p class="email">solicitous77@gmail.com</p>
-  <p style="font-size:12px;">Ghana · Available for relevant remote and international opportunities</p>
+  <p class="email">emmanuel.tabiri@gmail.com</p>
+  <p style="font-size:12px">Ghana · Available for relevant remote and international opportunities</p>
 </section>
+</main>
 
 <footer>
   <p>© 2026 Emmanuel Owusu Tabiri. All rights reserved.</p>
   <p>Project Management · Public Health · Research · Data Analytics · Grants &amp; Partnerships · Evangelism &amp; Missions</p>
 </footer>
 
+<script>
+/* Gallery fallback: try alternate file names, then hide any photo that cannot load or duplicates an earlier one. */
+(function(){
+  var seen={}, imgs=document.querySelectorAll('#gallery img');
+  function drop(img){var f=img.closest('.mission-photo'); if(f) f.style.display='none';}
+  function check(img){var s=img.currentSrc||img.src; if(seen[s]) drop(img); else seen[s]=1;}
+  imgs.forEach(function(img){
+    var alts=(img.getAttribute('data-alts')||'').split('|').filter(Boolean);
+    img.addEventListener('error',function(){
+      if(alts.length){img.src=alts.shift();} else {drop(img);}
+    });
+    img.addEventListener('load',function(){check(img);});
+    if(img.complete && img.naturalWidth) check(img);
+  });
+})();
+</script>
 </body>
 </html>
