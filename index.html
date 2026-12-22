@@ -76,6 +76,10 @@ section{padding:85px 9%;scroll-margin-top:78px}
 .education-card{background:var(--cream);padding:22px;border-radius:5px;border-top:3px solid var(--gold)}
 .education-card h3{color:var(--navy);font-size:17px}
 .education-card p{color:var(--muted);font-size:13px;margin-top:6px}
+.stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+.stat{background:var(--cream);border-top:3px solid var(--gold);padding:18px;text-align:center}
+.stat strong{display:block;color:var(--navy);font-size:27px;line-height:1.2}
+.stat span{display:block;color:var(--muted);font-size:12px;margin-top:7px}
 .outreach-note{font-size:12px;color:var(--muted);margin-top:18px}
 .mission-gallery{margin-top:45px}
 .mission-gallery h3{color:var(--navy);margin-bottom:10px}
@@ -100,10 +104,11 @@ footer p+p{margin-top:5px}
  .hero{padding:75px 7%;min-height:500px}
  section{padding:65px 7%}
  .about-grid,.grid{grid-template-columns:1fr;gap:18px}
+ .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:420px){
  nav{padding:14px 6%}.logo{font-size:16px}
- .hero h1{letter-spacing:-1px}
+ .hero h1{letter-spacing:-1px}.stat{padding:14px 9px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
 </style>
@@ -306,7 +311,16 @@ footer p+p{margin-top:5px}
 
   <h3 style="color:var(--navy);margin:38px 0 14px">Selected Outreach Records</h3>
   <p class="section-intro" style="margin-bottom:18px">Reported attendance and recorded salvation decisions from selected outreach activities.</p>
-  <p class="section-intro" style="margin-bottom:0">Tafo: 615 attendees. 3koso Grounds: 560 attendees, 125 salvation decisions. Lake Bosomtwe: 500 attendees, 150 salvation decisions. Bekwai: 350 attendees, 50 salvation decisions.</p>
+  <div class="stat-grid">
+    <div class="stat"><strong>615</strong><span>Tafo outreach attendees</span></div>
+    <div class="stat"><strong>560</strong><span>3koso Grounds attendees</span></div>
+    <div class="stat"><strong>125</strong><span>Recorded salvation decisions at 3koso Grounds</span></div>
+    <div class="stat"><strong>500</strong><span>Lake Bosomtwe attendees</span></div>
+    <div class="stat"><strong>150</strong><span>Recorded salvation decisions at Lake Bosomtwe</span></div>
+    <div class="stat"><strong>350</strong><span>Bekwai outreach attendees</span></div>
+    <div class="stat"><strong>50</strong><span>Recorded salvation decisions at Bekwai</span></div>
+    <div class="stat"><strong>~25</strong><span>People reported to have given their lives to Christ during Hyrieso mission outreach</span></div>
+  </div>
   <p class="outreach-note">The figures are presented as reported outreach records. Attendance and recorded decisions are distinct measures and should not be interpreted as independently verified outcomes.</p>
 
   <article class="card" style="margin-top:22px">
