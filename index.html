@@ -96,6 +96,12 @@ section{padding:85px 9%;scroll-margin-top:78px}
 .project-photo{background:var(--cream);border:1px solid var(--border);border-radius:6px;overflow:hidden}
 .project-photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .project-photo figcaption{padding:10px 14px;font-size:13px}
+.cover{margin-top:18px;max-width:520px}
+.more summary{list-style:none;cursor:pointer;margin-top:12px}
+.more summary::-webkit-details-marker{display:none}
+.more[open] summary{margin-bottom:16px}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+#projects .grid,#missions .grid{align-items:start}
 .contact-section{background:linear-gradient(120deg,#101e35,#203958);color:#fff;text-align:center}
 .contact-section .section-title{color:#fff}
 .contact-section p{color:#d0d9e6;max-width:700px;margin:0 auto 25px}
@@ -195,7 +201,15 @@ footer p+p{margin-top:5px}
       <h3>Cardiometabolic Risk Profiles in Hyrieso</h3>
       <p>Community-based research in Hyrieso, Kintampo, Ghana, examining cardiometabolic indicators and population health characteristics.</p>
       <ul><li>Community outreach and data collection.</li><li>Blood pressure and glucose measurements.</li><li>Research concept and manuscript development.</li><!-- TODO (only if true): add a line on ethical approval and consent, and that screening was kept separate from the evangelism --></ul>
-      <p style="margin-top:14px"><a class="btn" href="#hyrieso-photos">View outreach photos</a></p>
+      <div class="cover" id="hyrieso-photos">
+        <figure class="project-photo"><a href="Hyrieso%205.jpeg" target="_blank" rel="noopener"><img src="Hyrieso%205.jpeg" alt="Community gathering at the Hyrieso outreach" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Community gathering at the Hyrieso outreach</figcaption></figure>
+        <details class="more"><summary class="btn">View more photos</summary>
+        <div class="more-grid">
+          <figure class="project-photo"><a href="Hyrieso%203.jpeg" target="_blank" rel="noopener"><img src="Hyrieso%203.jpeg" alt="Health outreach table in Hyrieso" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Health outreach table in Hyrieso</figcaption></figure>
+          <figure class="project-photo"><a href="Hyrieso%204.jpeg" target="_blank" rel="noopener"><img src="Hyrieso%204.jpeg" alt="Community members at the outreach in Hyrieso" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Community members at the outreach in Hyrieso</figcaption></figure>
+        </div>
+        </details>
+      </div>
     </article>
     <article class="card">
       <div class="card-number">PROJECT MANAGEMENT</div>
@@ -208,7 +222,24 @@ footer p+p{margin-top:5px}
         <li>Prepared daily, weekly and monthly reports on workforce, progress, materials and risks.</li>
         <li>Introduced safety recommendations, including an on-site first-aid kit and vegetation control, and designed a digital daily-reporting form.</li>
       </ul>
-      <p style="margin-top:14px"><a class="btn" href="#albert-photos">View photos and video</a></p>
+      <div class="cover" id="albert-photos">
+        <figure class="project-photo"><a href="The%20Albert%208.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%208.jpeg" alt="The Albert Project: house with arched balconies" loading="lazy"></a><figcaption>House with arched balconies</figcaption></figure>
+        <details class="more"><summary class="btn">View photos and video</summary>
+        <div style="max-width:320px;margin:0 auto 26px">
+      <iframe src="https://www.youtube.com/embed/8yRkEDTe5Bo" title="The Albert Project video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="width:100%;aspect-ratio:9/16;border:0;border-radius:6px;display:block"></iframe>
+      <p style="text-align:center;font-size:13px;margin-top:8px"><a href="https://youtube.com/shorts/8yRkEDTe5Bo" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    </div>
+        <div class="more-grid">
+          <figure class="project-photo"><a href="The%20Albert%203.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%203.jpeg" alt="The Albert Project: row of houses and compound walls" loading="lazy"></a><figcaption>Row of houses and compound walls</figcaption></figure>
+          <figure class="project-photo"><a href="The%20Albert%204.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%204.jpeg" alt="The Albert Project: compounds viewed from a balcony" loading="lazy"></a><figcaption>Compounds viewed from a balcony</figcaption></figure>
+          <figure class="project-photo"><a href="The%20Albert%207.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%207.jpeg" alt="The Albert Project: house exterior and entrance drive" loading="lazy"></a><figcaption>House exterior and entrance drive</figcaption></figure>
+          <figure class="project-photo"><a href="The%20Albert%206.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%206.jpeg" alt="The Albert Project: front view with arched window" loading="lazy"></a><figcaption>Front view with arched window</figcaption></figure>
+          <figure class="project-photo"><a href="The%20Albert%205.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%205.jpeg" alt="The Albert Project: house behind its boundary wall" loading="lazy"></a><figcaption>House behind its boundary wall</figcaption></figure>
+          <figure class="project-photo"><a href="The%20Albert%202.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%202.jpeg" alt="The Albert Project: arched house seen from a neighbouring balcony" loading="lazy"></a><figcaption>Arched house seen from a neighbouring balcony</figcaption></figure>
+          <figure class="project-photo"><a href="The%20Albert%201.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%201.jpeg" alt="The Albert Project: interior room with tiled floor" loading="lazy"></a><figcaption>Interior room with tiled floor</figcaption></figure>
+        </div>
+        </details>
+      </div>
     </article>
     <article class="card">
       <div class="card-number">GRANTS &amp; DEVELOPMENT</div>
@@ -216,32 +247,6 @@ footer p+p{margin-top:5px}
       <p>Partnership development, funding opportunity identification, proposal development and research collaboration through DIaDeRC.</p>
       <ul><li>Grant opportunity research.</li><li>Proposal development support.</li><li>Research and institutional partnerships.</li><!-- TODO: add proposals prepared or funds sought --></ul>
     </article>
-  </div>
-  <div class="project-gallery" id="albert-photos">
-    <h3>The Albert Project in pictures and video</h3>
-    <p class="section-intro">Ahodwo, Kumasi. Select a photo to see it full size.</p>
-    <div style="max-width:320px;margin:0 auto 26px">
-      <iframe src="https://www.youtube.com/embed/8yRkEDTe5Bo" title="The Albert Project video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="width:100%;aspect-ratio:9/16;border:0;border-radius:6px;display:block"></iframe>
-      <p style="text-align:center;font-size:13px;margin-top:8px"><a href="https://youtube.com/shorts/8yRkEDTe5Bo" target="_blank" rel="noopener">Watch on YouTube</a></p>
-    </div>
-    <div class="project-gallery-grid">
-    <figure class="project-photo"><a href="The%20Albert%208.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%208.jpeg" alt="The Albert Project: house with arched balconies" loading="lazy"></a><figcaption>House with arched balconies</figcaption></figure>
-    <figure class="project-photo"><a href="The%20Albert%203.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%203.jpeg" alt="The Albert Project: row of houses and compound walls" loading="lazy"></a><figcaption>Row of houses and compound walls</figcaption></figure>
-    <figure class="project-photo"><a href="The%20Albert%204.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%204.jpeg" alt="The Albert Project: compounds viewed from a balcony" loading="lazy"></a><figcaption>Compounds viewed from a balcony</figcaption></figure>
-    <figure class="project-photo"><a href="The%20Albert%207.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%207.jpeg" alt="The Albert Project: house exterior and entrance drive" loading="lazy"></a><figcaption>House exterior and entrance drive</figcaption></figure>
-    <figure class="project-photo"><a href="The%20Albert%206.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%206.jpeg" alt="The Albert Project: front view with arched window" loading="lazy"></a><figcaption>Front view with arched window</figcaption></figure>
-    <figure class="project-photo"><a href="The%20Albert%205.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%205.jpeg" alt="The Albert Project: house behind its boundary wall" loading="lazy"></a><figcaption>House behind its boundary wall</figcaption></figure>
-    <figure class="project-photo"><a href="The%20Albert%202.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%202.jpeg" alt="The Albert Project: arched house seen from a neighbouring balcony" loading="lazy"></a><figcaption>Arched house seen from a neighbouring balcony</figcaption></figure>
-    <figure class="project-photo"><a href="The%20Albert%201.jpeg" target="_blank" rel="noopener"><img src="The%20Albert%201.jpeg" alt="The Albert Project: interior room with tiled floor" loading="lazy"></a><figcaption>Interior room with tiled floor</figcaption></figure>
-    </div>
-  </div>
-  <div class="project-gallery" id="hyrieso-photos">
-    <h3>Hyrieso community health outreach</h3>
-    <div class="project-gallery-grid">
-      <figure class="project-photo"><a href="Hyrieso%203.jpeg" target="_blank" rel="noopener"><img src="Hyrieso%203.jpeg" alt="Health outreach table in Hyrieso" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Health outreach table in Hyrieso</figcaption></figure>
-      <figure class="project-photo"><a href="Hyrieso%204.jpeg" target="_blank" rel="noopener"><img src="Hyrieso%204.jpeg" alt="Community members at the outreach in Hyrieso" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Community members at the outreach in Hyrieso</figcaption></figure>
-      <figure class="project-photo"><a href="Hyrieso%205.jpeg" target="_blank" rel="noopener"><img src="Hyrieso%205.jpeg" alt="Community gathering at the Hyrieso outreach" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Community gathering at the Hyrieso outreach</figcaption></figure>
-    </div>
   </div>
 </section>
 
@@ -362,34 +367,36 @@ footer p+p{margin-top:5px}
     <div class="card-number">HYRIESO COMMUNITY MISSION</div>
     <h3>Evangelism in Hyrieso</h3>
     <p>Mission and preaching activities took place in Hyrieso. Approximately 25 people were reported to have given their lives to Christ. Seven new people were subsequently reported to have attended the Church of Deeper Life the following Sunday.</p>
+      <div class="cover" id="hyrieso-mission-photos">
+        <figure class="project-photo"><a href="Hyrieso%201.jpeg" target="_blank" rel="noopener"><img src="Hyrieso%201.jpeg" alt="Evening mission activity in Hyrieso" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Evening mission activity in Hyrieso</figcaption></figure>
+        <details class="more"><summary class="btn">View more photos</summary>
+        <div class="more-grid">
+          <figure class="project-photo"><a href="Hyrieso%202.jpeg" target="_blank" rel="noopener"><img src="Hyrieso%202.jpeg" alt="At the Hyrieso outreach" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>At the Hyrieso outreach</figcaption></figure>
+        </div>
+        </details>
+      </div>
   </article>
-  <div class="project-gallery">
-    <h3>Hyrieso mission in pictures</h3>
-    <div class="project-gallery-grid">
-      <figure class="project-photo"><a href="Hyrieso%201.jpeg" target="_blank" rel="noopener"><img src="Hyrieso%201.jpeg" alt="Evening mission activity in Hyrieso" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Evening mission activity in Hyrieso</figcaption></figure>
-      <figure class="project-photo"><a href="Hyrieso%202.jpeg" target="_blank" rel="noopener"><img src="Hyrieso%202.jpeg" alt="At the Hyrieso outreach" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>At the Hyrieso outreach</figcaption></figure>
-    </div>
-  </div>
   <article class="card" id="sandema-mission" style="margin-top:35px">
     <div class="card-number">DECEMBER 2026 · UPPER EAST REGION</div>
     <h3>Sandema Mission, Glory Missionary Ministry</h3>
     <p>Member of a 12-person mission team in Sandema and surrounding communities, including Balansa, Wiaga Guuta and Kaligiisa. The mission included house-to-house evangelism, convention services, prayer for the sick, ministry to children and meetings with church leaders.</p>
     <p style="margin-top:14px"><a class="btn" href="GMM-Mission-Report-2026.pdf" target="_blank" rel="noopener">Read the mission report (PDF)</a></p>
+      <div class="cover" id="sandema-photos">
+        <figure class="project-photo"><a href="Sandema%208.jpeg" target="_blank" rel="noopener"><img src="Sandema%208.jpeg" alt="Sandema mission: outdoor service under the trees" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Outdoor service under the trees</figcaption></figure>
+        <details class="more"><summary class="btn">View more photos</summary>
+        <div class="more-grid">
+          <figure class="project-photo"><a href="Sandema%207.jpeg" target="_blank" rel="noopener"><img src="Sandema%207.jpeg" alt="Sandema mission: house-to-house evangelism" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>House-to-house evangelism</figcaption></figure>
+          <figure class="project-photo"><a href="Sandema%205.jpeg" target="_blank" rel="noopener"><img src="Sandema%205.jpeg" alt="Sandema mission: evening prayer service" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Evening prayer service</figcaption></figure>
+          <figure class="project-photo"><a href="Sandema%202.jpeg" target="_blank" rel="noopener"><img src="Sandema%202.jpeg" alt="Sandema mission: evening gathering" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Evening gathering</figcaption></figure>
+          <figure class="project-photo"><a href="Sandema%204.jpeg" target="_blank" rel="noopener"><img src="Sandema%204.jpeg" alt="Sandema mission: team members on the field" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Team members on the field</figcaption></figure>
+          <figure class="project-photo"><a href="Sandema%201.jpeg" target="_blank" rel="noopener"><img src="Sandema%201.jpeg" alt="Sandema mission: with children in the community" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>With children in the community</figcaption></figure>
+          <figure class="project-photo"><a href="Sandema%209.jpeg" target="_blank" rel="noopener"><img src="Sandema%209.jpeg" alt="Sandema mission: time with children" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Time with children</figcaption></figure>
+          <figure class="project-photo"><a href="Sandema%203.jpeg" target="_blank" rel="noopener"><img src="Sandema%203.jpeg" alt="Sandema mission: evening visit with children" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Evening visit with children</figcaption></figure>
+          <figure class="project-photo"><a href="Sandema%206.jpeg" target="_blank" rel="noopener"><img src="Sandema%206.jpeg" alt="Sandema mission: group photo under the trees" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Group photo under the trees</figcaption></figure>
+        </div>
+        </details>
+      </div>
   </article>
-  <div class="project-gallery">
-    <h3>Sandema mission in pictures</h3>
-    <div class="project-gallery-grid">
-      <figure class="project-photo"><a href="Sandema%208.jpeg" target="_blank" rel="noopener"><img src="Sandema%208.jpeg" alt="Sandema mission: outdoor service under the trees" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Outdoor service under the trees</figcaption></figure>
-      <figure class="project-photo"><a href="Sandema%207.jpeg" target="_blank" rel="noopener"><img src="Sandema%207.jpeg" alt="Sandema mission: house-to-house evangelism" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>House-to-house evangelism</figcaption></figure>
-      <figure class="project-photo"><a href="Sandema%205.jpeg" target="_blank" rel="noopener"><img src="Sandema%205.jpeg" alt="Sandema mission: evening prayer service" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Evening prayer service</figcaption></figure>
-      <figure class="project-photo"><a href="Sandema%202.jpeg" target="_blank" rel="noopener"><img src="Sandema%202.jpeg" alt="Sandema mission: evening gathering" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Evening gathering</figcaption></figure>
-      <figure class="project-photo"><a href="Sandema%204.jpeg" target="_blank" rel="noopener"><img src="Sandema%204.jpeg" alt="Sandema mission: team members on the field" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Team members on the field</figcaption></figure>
-      <figure class="project-photo"><a href="Sandema%201.jpeg" target="_blank" rel="noopener"><img src="Sandema%201.jpeg" alt="Sandema mission: with children in the community" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>With children in the community</figcaption></figure>
-      <figure class="project-photo"><a href="Sandema%209.jpeg" target="_blank" rel="noopener"><img src="Sandema%209.jpeg" alt="Sandema mission: time with children" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Time with children</figcaption></figure>
-      <figure class="project-photo"><a href="Sandema%203.jpeg" target="_blank" rel="noopener"><img src="Sandema%203.jpeg" alt="Sandema mission: evening visit with children" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Evening visit with children</figcaption></figure>
-      <figure class="project-photo"><a href="Sandema%206.jpeg" target="_blank" rel="noopener"><img src="Sandema%206.jpeg" alt="Sandema mission: group photo under the trees" loading="lazy" style="aspect-ratio:4/3;object-fit:contain"></a><figcaption>Group photo under the trees</figcaption></figure>
-    </div>
-  </div>
 </section>
 
 <section id="education">
